@@ -6,7 +6,7 @@ class Solution {
         int p = tmpN%a; // 나머지
         answer+=b*m;
         while(m>0){
-            tmpN = m+p;
+            tmpN = b*m+p;
             m = tmpN/a;
             p = tmpN%a;
             answer+=b*m;
